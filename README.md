@@ -56,23 +56,6 @@ Retro Rewind is a massive custom track distribution featuring tracks from SMK th
 
 ---
 
-# Running Beehind 🐝
-**Developer | Speed-Based Third-Person Platformer**
-
-<p align="center">
-  <a href="https://store.steampowered.com/app/4250560/Running_Beehind/">
-    <img src="https://img.shields.io/badge/View_on_Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.itch.zone/aW1nLzI0NTAxNTk3LnBuZw==/original/v4hSwh.png" alt="Running Beehind" width="700" style="border-radius: 10px;"/>
-</p>
-
-Set in the buzzing city of **Waspington**, *Running Beehind* focuses on expressive movement and fluid traversal.
-
----
-
 # 🛠️ Uiana Map Importer
 **Plugin Developer | Unreal Engine Tooling**
 
